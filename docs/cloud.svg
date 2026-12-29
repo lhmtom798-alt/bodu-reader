@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="560" viewBox="0 0 400 560">
+<defs><linearGradient id="rose" x2="0" y2="1"><stop stop-color="#51394b"/><stop offset=".8" stop-color="#d68b79"/></linearGradient></defs>
+<path fill="url(#rose)" d="M0 0H400V560H0Z"/>
+<circle cx="262" cy="249" r="100" fill="#edbb93"/>
+<g fill="#e4ad98"><path d="M400 212H199L260 207Q266 196 307 198Q331 171 360 197Q377 193 400 183Z"/><path d="M0 280H284L214 276Q203 263 160 270Q105 220 64 268H0Z"/></g>
+<path fill="#b66f69" d="M0 332Q109 258 208 338Q277 371 400 284V560H0Z"/>
+<path fill="#824c58" d="M0 366Q50 327 204 368T400 321V560H0Z"/>
+<path fill="#543748" d="M0 423Q111 420 228 382L245 394V364L274 354H306V383Q361 370 400 382V560H0Z"/>
+<path fill="#372938" d="M225 367Q264 355 274 327Q304 353 333 352Q313 373 225 367ZM270 338L271 307H275L277 338Z"/>
+<path fill="#fbd6a6" d="M262 372H270V383H262ZM277 372H285V383H277ZM292 372H300V383H292Z"/>
+<path fill="#322535" d="M0 363Q73 441 219 448T400 502V560H0Z"/>
+</svg>

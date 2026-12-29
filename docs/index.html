@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#faf9f5">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="泊读">
+<link rel="apple-touch-icon" sizes="180x180" href="apple.png">
+<link rel="icon" href="icon.svg">
+<link rel="manifest" href="app.webmanifest">
+<link rel="stylesheet" href="style.css">
+<meta name="description" content="泊读是开源的中文离线阅读器。用自己的 TXT 或 EPUB 阅读，书籍和进度存放在当前设备。">
+<title>泊读 · 开源离线阅读器</title>
+</head>
+<body>
+<main id="home">
+<header><div id="brand"><img src="icon.svg" alt="">泊读</div>
+<div class="tools"><button data-act="find" aria-label="搜索书架"></button><button data-act="about" aria-label="设置与离线状态"></button><button data-act="import" class="primary">导入书籍</button></div></header>
+<div id="shelf" aria-live="polite">正在打开书架…</div>
+<footer><button data-act="about" id="status">正在检查离线状态</button></footer>
+</main>
+<main id="reader" hidden>
+<div id="running"></div><div class="rbar"><button data-act="back" aria-label="返回书架"></button><div id="rtitle"></div><button data-act="search" aria-label="全文搜索"></button><button data-act="mark" aria-label="添加书签"></button></div>
+<div id="page" tabindex="0" role="region" aria-label="正文，轻点左右翻页，中间收起工具栏"><article id="paper"></article></div>
+<progress id="readingProgress" aria-label="全书阅读进度" max="1" value="0"></progress><div id="meter"><span id="chapter"></span><button id="counter" data-act="jump"></button></div>
+<div id="turnLayer" aria-hidden="true" inert hidden></div>
+<div id="controls"><div class="progress"><button data-act="prev">上一章</button><input type="range" id="slider" min="0" max="10000" aria-label="全书进度"><button data-act="next">下一章</button></div>
+<nav><button data-act="toc">目录</button><button data-act="jump">进度</button><button data-act="night">夜间</button><button data-act="type">设置</button></nav></div>
+</main>
+<dialog id="sheet" aria-labelledby="heading"><div id="sheetHead"><h2 id="heading"></h2><button data-act="close" aria-label="关闭"></button></div><div id="panel"></div></dialog>
+<div role="status" id="toast" hidden></div>
+<script type="module" src="app.js"></script>
+</body></html>
